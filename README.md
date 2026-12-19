@@ -1,4 +1,4 @@
-Experienced entrepreneur and tech consultant, most recently building AI software and delivering business solutions at a leading Microsoft partner. I specialize in delivering robust, scalable, AI enabled applications to increase operational efficiency for businesses of all sizes.
+Entrepreneur and tech consultant, most recently building AI enabled software at a leading Microsoft partner. I specialize in delivering robust, enterprise grade applications to increase operational efficiency for businesses of all sizes.
 
 Always learning 🤙
 
